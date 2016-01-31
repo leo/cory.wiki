@@ -1,0 +1,1 @@
+Noticed something that isn't correct? Please [open an issue](https://github.com/leo/cory/issues).
