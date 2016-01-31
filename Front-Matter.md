@@ -25,3 +25,5 @@ But wait! That's not the only thing you can do with it. It's even possible to se
 layout: home
 ---
 ```
+
+Now the page that contains this property will be wrapped into the `home` layout, rather than into the default one.
