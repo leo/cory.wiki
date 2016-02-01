@@ -12,3 +12,5 @@ You're finished! :loudspeaker: :turtle:
 --
 
 Running the command will do the things explained on top of this page. After it's finished, your site will be available on the URL that is located in your repo's Settings under "GitHub Pages".
+
+**Important:** Cory doesn't yet support user or organization sites - only project sites. Support for those will be added soon.
